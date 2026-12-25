@@ -407,3 +407,34 @@ nav .sos svg{width:24px;height:24px}
 .foot{text-align:center;font-size:11px;color:var(--muted);margin-top:30px;opacity:.7}
 .link{background:none;border:none;color:var(--muted);font-size:13px;text-decoration:underline;margin-top:16px;width:100%}
 select{appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--muted) 50%),linear-gradient(135deg,var(--muted) 50%,transparent 50%);background-position:calc(100% - 22px) 50%,calc(100% - 16px) 50%;background-size:6px 6px;background-repeat:no-repeat}
+
+/* ===== iPhone tarzı görünüm: etkinlik halkası · Mehmet Karadeniz, 2026-2027 =====
+   Yalnız görünüm katmanı; yukarıdaki kuralları ezer, işlevlere dokunmaz. */
+:root{--bg:#000;--card:#1a1b1d;--card2:#2a2b2e;--line:#35363a;--text:#fff;--muted:#a0a3a8;--lime:#a6ff3f;--teal:#22e0d0;--violet:#a583ff;--r:26px;--grad:linear-gradient(135deg,#b8ff3c 0%,#1fe0c4 100%)}
+body{background:#000;font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",Inter,Roboto,"Segoe UI",system-ui,sans-serif}
+.wrap{padding:16px 16px 140px}
+.logo{font-size:20px;letter-spacing:-.4px}
+.iconbtn{border:0;border-radius:50%;background:var(--card)}
+.title{font-size:36px;letter-spacing:-1.3px}.sub{font-size:16px}.back{color:var(--lime);font-size:17px}
+.sech{font-size:22px;color:var(--text);text-transform:none;letter-spacing:-.5px;margin:32px 2px 14px;align-items:baseline}.sech span{font-size:15px;color:var(--muted);font-weight:500}
+.card,.rowlink,.organ,.bdg,.acc,.cat,.ms .box,.tile,.iconbtn,.seg,.wk span,.cnt button,.stepper button,.rc button,.pnum,.bopts button,.minichips button,.presets button,.btn.sec,.btn.ghost{border:0}
+.card{padding:20px}.rowlink{border-radius:26px;padding:18px 20px}.rowlink b{font-size:17px}.rowlink small{font-size:14px}.organ,.bdg,.cat{border-radius:26px}
+.k{font-size:15px;font-weight:600}.v{font-size:32px;font-weight:700;letter-spacing:-1.2px}.ic{border-radius:50%;width:36px;height:36px}
+/* İmza: siyah zeminde parlayan iri etkinlik halkası */
+.hero{background:none;padding:6px 0 4px}.hero .ringbox{width:min(300px,78vw);height:min(300px,78vw)}.hero .ringbox svg{width:100%;height:100%}.hero .ringbox circle{stroke-width:22}.hero .ringbox circle:first-of-type{stroke:#1c2a14}
+.ringbox .d{font-size:92px;font-weight:800;background:none;color:#fff;-webkit-text-fill-color:#fff}.ringbox .l{font-size:16px}
+.tiles{gap:0;background:var(--card);border-radius:26px;padding:16px 0;margin-top:26px}.tile{background:none;border-radius:0;padding:0 6px}.tile+.tile{border-left:.5px solid var(--line)}.tile b{font-size:28px;letter-spacing:-.8px}.tile:nth-child(1) b{color:var(--lime)}.tile:nth-child(2) b{color:var(--teal)}.tile:nth-child(3) b{color:var(--violet)}.tile span{font-size:13px}
+.motto{background:var(--card)}.motto .q{font-size:20px;letter-spacing:-.3px}
+.week{gap:4px}.wd b{border:0;border-radius:50%}.wd.ok b{background:var(--lime);color:#0c1f00}.wd.slip b{background:rgba(251,191,36,.22)}.wd{font-size:13px}
+.cb{border-radius:50%}.goal{border-width:.5px}.goal .gt{font-size:17px}.cnt button{border-radius:50%;width:34px;height:34px}
+.stepper button,.rc button{border-radius:50%}.cal .c{border-radius:50%}
+.btn{border-radius:999px;font-size:17px;padding:17px}.btn.dng{border:0;background:rgba(251,113,133,.16)}
+label{font-size:15px}input,textarea,select{border:0;border-radius:18px;font-size:17px;outline:2px solid transparent}input:focus,textarea:focus{outline-color:var(--lime)}input[type=range]{outline:0}
+.sw{width:52px;height:32px}.sw span::before{width:28px;height:28px;left:2px;top:2px}.sw input:checked+span{background:#34c759}.sw input:checked+span::before{background:#fff}
+.nrow{border-width:.5px}.nrow .t b{font-size:17px;font-weight:500}.nrow .t small{font-size:14px}
+.seg{border-radius:14px;padding:3px;gap:0;background:var(--card2)}.seg button{border-radius:11px;padding:10px 6px;font-size:15px}.seg button.on{background:#636469;color:#fff}
+.ms .tm,.pday,.cb-k{text-transform:none;letter-spacing:0;font-size:14px}.ms .ds{font-size:17px}
+.moods button{border-radius:50%;border-width:2px;border-color:transparent}
+nav{left:50%;right:auto;transform:translateX(-50%);bottom:calc(14px + env(safe-area-inset-bottom));width:min(440px,calc(100% - 24px));border:0;border-radius:36px;padding:6px 8px;background:rgba(44,45,49,.74);-webkit-backdrop-filter:blur(28px) saturate(1.8);backdrop-filter:blur(28px) saturate(1.8);box-shadow:inset 0 0 0 .5px rgba(255,255,255,.2),0 18px 40px -12px #000}
+nav button{font-size:12px;color:#d4d6da}nav .sos{width:60px;height:60px;margin:-2px 2px;font-size:11px;letter-spacing:0;box-shadow:none}
+.ov .x{border:0}.sheet .box{border:0;border-radius:36px 36px 0 0}.sheet h3{font-size:26px;letter-spacing:-.6px}.toast{border:0;border-radius:999px}
