@@ -27,6 +27,8 @@ const LANG_TR = {
     bilgi_merkezi: "Bilgi merkezi",
     bildirimler: "Bildirimler",
     ayarlar: "Ayarlar",
+    gece_gunduz: "Gece / gündüz",
+    adres_kopyalandi: "Adres kopyalandı",
     gun_sigarasiz: "gün sigarasız",
     saat: "saat",
     dakika: "dakika",

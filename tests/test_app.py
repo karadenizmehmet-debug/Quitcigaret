@@ -177,6 +177,17 @@ def test_habit_insights(b):
     pg.click("#ins-card >> text=Tüm bulgular"); assert pg.locator("#sheetBox .ins").count() == len(ins)
     no_errors(pg)
 
+def test_theme_toggle_persists(b):
+    pg = new_page(b)
+    assert pg.locator("#v-setup .app-ver").inner_text().startswith("v")
+    pg.click("#v-setup .tema-dgm")
+    assert pg.evaluate("document.documentElement.dataset.theme") == "light"
+    pg.reload(); seeded(pg)
+    assert pg.evaluate("document.documentElement.dataset.theme") == "light"
+    pg.click("#v-home .tema-dgm")
+    assert pg.evaluate("document.documentElement.dataset.theme || ''") == ""
+    no_errors(pg)
+
 def test_app_version_matches_cache(b):
     import re
     cache = re.search(r"CACHE = 'nefes-(v[\d.]+)'", (ROOT/"sw.js").read_text()).group(1)
